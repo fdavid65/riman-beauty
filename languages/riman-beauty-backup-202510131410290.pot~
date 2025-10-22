@@ -1,0 +1,223 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Riman Beauty\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-06 21:05+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.8.2; php-8.2.27\n"
+"X-Domain: riman-beauty"
+
+#: functions.php:349
+#, php-format
+msgid "%1$s"
+msgstr ""
+
+#: front-page.php:138
+msgid "...and %d more product"
+msgid_plural "...and %d more products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: functions.php:354
+msgid "A hozzászólásod moderálásra vár."
+msgstr ""
+
+#: footer.php:54
+msgid "All rights reserved."
+msgstr ""
+
+#: front-page.php:169
+msgid "Begin your journey to radiance."
+msgstr ""
+
+#: footer.php:82
+msgid "Benefits"
+msgstr ""
+
+#: footer.php:20
+msgid "Blog"
+msgstr ""
+
+#: front-page.php:35
+msgid "Botalab body wash"
+msgstr ""
+
+#: footer.php:68 footer.php:105 footer.php:120 footer.php:137
+msgid "Close"
+msgstr ""
+
+#: footer.php:26
+msgid "Contact"
+msgstr ""
+
+#: footer.php:103
+msgid "Contact us"
+msgstr ""
+
+#: front-page.php:34
+msgid "Dermatology Booster and Serum"
+msgstr ""
+
+#: footer.php:79
+msgid "Description"
+msgstr ""
+
+#: front-page.php:152
+msgid "Details"
+msgstr ""
+
+#: front-page.php:16
+msgid ""
+"Discover the perfect harmony of science and nature in our premium cosmetics."
+msgstr ""
+
+#. Description of the theme
+msgid ""
+"Egyedi WordPress sablon a Riman Beauty &amp; Body számára, Bootstrap 5 "
+"alapokon."
+msgstr ""
+
+#: footer.php:21
+msgid "FAQ"
+msgstr ""
+
+#. Author of the theme
+msgid "Farkas Dávid"
+msgstr ""
+
+#: front-page.php:94
+msgid "Featured Package Deals"
+msgstr ""
+
+#: front-page.php:45
+msgid "Featured Products"
+msgstr ""
+
+#: front-page.php:171
+msgid "First Steps"
+msgstr ""
+
+#: footer.php:45
+msgid "Follow us"
+msgstr ""
+
+#: footer.php:89
+msgid "Full ingredient list (INCI)"
+msgstr ""
+
+#: functions.php:27
+msgid "Főmenü"
+msgstr ""
+
+#: footer.php:132
+msgid "Gift:"
+msgstr ""
+
+#: front-page.php:180
+msgid "Hands holding a Korean cosmetic product"
+msgstr ""
+
+#. Author URI of the theme
+msgid "https://fdavid.hu"
+msgstr ""
+
+#: front-page.php:33
+msgid "Incellderm Radiancome 100 product"
+msgstr ""
+
+#: front-page.php:184
+msgid ""
+"Korean skincare is more than a routine; it is a philosophy that focuses on "
+"preserving and nourishing the skin's health. We combine centuries-old "
+"traditions based on natural ingredients with the latest scientific "
+"innovations. Our goal is not to cover up imperfections, but to strengthen "
+"the skin's natural protective barrier, achieve deep hydration, and attain "
+"timeless radiance."
+msgstr ""
+
+#: footer.php:36
+msgid "Language"
+msgstr ""
+
+#: front-page.php:17
+msgid "Our Products"
+msgstr ""
+
+#: footer.php:127
+msgid "Package contents:"
+msgstr ""
+
+#: footer.php:119
+msgid "Package Details"
+msgstr ""
+
+#: footer.php:19
+msgid "Packages"
+msgstr ""
+
+#: searchform.php:6
+msgctxt "placeholder"
+msgid "Keresés a blogon…"
+msgstr ""
+
+#: footer.php:67
+msgid "Product Details"
+msgstr ""
+
+#: footer.php:74
+msgid "Product image"
+msgstr ""
+
+#: footer.php:18
+msgid "Products"
+msgstr ""
+
+#: front-page.php:15
+msgid "Pure beauty, tailored to your skin."
+msgstr ""
+
+#. Name of the theme
+msgid "Riman Beauty"
+msgstr ""
+
+#: footer.php:15
+msgid "Sitemap"
+msgstr ""
+
+#: front-page.php:95
+msgid ""
+"Start your journey to radiant skin with our carefully curated starter sets."
+msgstr ""
+
+#. Name of the template
+#: template-termekek.php:2
+msgid "Termékek Oldal (Szűrhető)"
+msgstr ""
+
+#: header.php:18
+msgid "Toggle navigation"
+msgstr ""
+
+#: front-page.php:85
+msgid "View All Products"
+msgstr ""
+
+#: front-page.php:170
+msgid ""
+"We offer not just products, but a complete experience that helps you "
+"discover your skin's true potential. Join us and experience the confidence "
+"that healthy skin gives."
+msgstr ""
+
+#: front-page.php:183
+msgid "Where tradition meets innovation."
+msgstr ""
