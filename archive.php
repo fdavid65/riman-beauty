@@ -42,8 +42,8 @@
                         <?php 
                         the_posts_pagination([
                             'mid_size'  => 2,
-                            'prev_text' => 'Előző',
-                            'next_text' => 'Következő',
+                            'prev_text' => __( 'Previous', 'riman-beauty' ),
+                            'next_text' => __( 'Next', 'riman-beauty' ),
                             'screen_reader_text' => ' ',
                         ]);
                         ?>

@@ -14,6 +14,7 @@
         'orderby' => 'name',
         'order'   => 'ASC',
         'hide_empty' => true,
+        'lang'       => function_exists('pll_current_language') ? pll_current_language() : '',
     ]);
     if ( ! empty( $categories ) ) :
     ?>
